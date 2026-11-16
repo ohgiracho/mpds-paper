@@ -15,6 +15,12 @@ All paths below are relative to this `revision/` directory. The parent README de
 
 `data_s1/Data_S1_revision_260930_v4.xlsx` is the current analysis workbook. The `Human_Expert` worksheet has two anonymized raters' scores for 70 run-2 outputs, and `analysis/human_expert_2rater_public_v1/` contains public aggregate analyses without the original filled evaluator forms or administrative blind key. The `PBA_Followup` worksheet summarizes the reported washing comparison; raw instrument files are not included.
 
+## Follow-up Supporting Information tables
+
+The `Appeal_Tables` worksheet in Data S1 and the [companion CSVs](analysis/appeal/) give the revised Tables S6, S10–S13, S16, and S17. Table numbers refer to the follow-up revision.
+
+Tables S10 and S12 contain the corrected evidence-audit results. The `Primary10_Claims` and `Component_Claims` worksheets and the corresponding earlier Pass 2 releases document the submitted audit before the corrections. The individual expert rating forms and the source PDFs are outside the scope of this release.
+
 `analysis/compute_usage_summary.csv` provides provider-reported token counts, API-call counts, failures, and recorded runtime for the 276 public generation manifests, together with the retained usage-based cost estimates for the official Claude Core10 Pass 2 evidence audit. `NR` denotes a value that is not retrospectively recoverable from the released records, not zero. For Gemini rows, cached-input tokens are already included in input tokens and are not added again.
 
 The source run status was required to be `COMPLETE`, with both `final.txt` and `full_output.txt` present and their source hashes matching the original manifest. Excluded failed and interrupted run directories were not silently converted to complete records. The Core10 count includes one additional canonical EOP run beyond the 100 second/third-replicate runs; the original first-replicate benchmark material remains under the parent `data/` bundle.
